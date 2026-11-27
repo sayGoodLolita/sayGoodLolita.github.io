@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 760" width="1920" height="760" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#111e39"/><stop offset=".54" stop-color="#2f6385"/><stop offset="1" stop-color="#80a7a8"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#fdcca4" stop-opacity=".52"/><stop offset="1" stop-color="#fdcca4" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ridge" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#2b5770"/><stop offset="1" stop-color="#142c49"/></linearGradient>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h1920v760H0z"/>
+ <ellipse cx="1300" cy="369" rx="390" ry="320" fill="url(#glow)"/>
+ <circle cx="1300" cy="350" r="68" fill="#ffdfbc" opacity=".94"/>
+ <g fill="#e3f1ef"><circle cx="342" cy="146" r="2.2" opacity=".72"/><circle cx="527" cy="95" r="1.7" opacity=".65"/><circle cx="1092" cy="116" r="2" opacity=".75"/><circle cx="1546" cy="143" r="1.8" opacity=".61"/><circle cx="1668" cy="65" r="2.3" opacity=".69"/><circle cx="790" cy="200" r="1.4" opacity=".54"/></g>
+ <path d="M0 434l152-85 122 18 175 98 126-22 190-114 66-12 134 79 126 48 136-28 156-80 92-12 232 113 213 16v308H0z" fill="#47758a"/>
+ <path d="M0 512l182-78 121 5 201 96 166-45 128-20 208 77 171-21 107-37 104 21 185 70 347-64v244H0z" fill="url(#ridge)"/>
+ <path d="M0 631l194-36 185 18 180 55 158-22 194 17 183-24 188 9 137-33 222 19 279-29v155H0z" fill="#16334d"/>
+ <g fill="none" stroke="#a8dcdb" stroke-linecap="round" opacity=".29"><path d="M1076 574h244m-191 15h325m-544 18h184m323-5h139m-619 23h145m132-3h170m-332 17h245" stroke-width="2"/></g>
+</svg>

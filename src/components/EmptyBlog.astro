@@ -1,0 +1,52 @@
+---
+import { Icon } from "astro-icon/components";
+import { url } from "../utils/url-utils";
+const { archive = false } = Astro.props;
+---
+{archive ? (
+    <section class="card-base p-7 md:p-12" aria-labelledby="archive-title">
+        <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--btn-regular-bg)] text-[var(--primary)]">
+            <Icon name="material-symbols:inventory-2-outline-rounded" class="h-7 w-7" aria-hidden="true" />
+        </div>
+        <h1 id="archive-title" class="mt-4 text-2xl font-bold text-neutral-900 dark:text-neutral-100 md:text-4xl">归档</h1>
+        <p class="mt-3 text-sm text-neutral-600 dark:text-neutral-400 md:text-base">还没有文章。</p>
+    </section>
+) : (
+    <div class="flex flex-col gap-4">
+        <section class="card-base relative isolate overflow-hidden"
+            style="background-image: radial-gradient(ellipse at 96% 105%, color-mix(in srgb, var(--primary) 13%, transparent), transparent 66%);" aria-labelledby="welcome-title">
+            <svg class="pointer-events-none absolute -bottom-9 -right-12 -z-10 h-auto w-[52%] max-w-[25.25rem] opacity-[.16] sm:-right-8 sm:opacity-[.23]" stroke="var(--primary)" width="404" height="306" viewBox="0 0 404 306" aria-hidden="true" fill="none">
+                <path d="M422 25C348 9 350 98 271 86S127 53 102 110 148 207 106 238 18 237-13 295"/>
+                <path d="M426 43c-65-17-59 78-150 65s-143-33-155 15 47 88 3 128-97 13-115 62"/>
+                <path d="M430 60c-67-14-54 83-152 68s-126-28-137 3 46 88 8 130-90 15-111 52"/>
+                <path d="M432 78c-62-17-50 88-150 69s-115-21-122 2 41 76 11 120-80 26-102 44"/>
+                <path d="M432 96c-59-16-45 88-148 70s-110-23-106 0 37 65 19 104-53 27-80 43"/>
+                <path d="M432 115c-55-18-45 85-144 72s-97-22-87 1 29 53 17 86-34 30-57 39"/>
+                <path d="M432 135c-51-14-41 80-142 71s-77-14-66 12 22 56-21 96"/>
+                <path d="M428 158c-46-15-43 72-137 69s-52 22-50 42-2 32-14 45"/>
+            </svg>
+            <div class="max-w-xl px-6 py-8 md:px-11 md:py-12">
+                <p class="flex items-center gap-2 text-xs font-bold tracking-widest text-[var(--primary)]">
+                    <span class="size-1.5 rounded-full bg-current" aria-hidden="true"></span> CHENEY'S BLOG
+                </p>
+                <h1 id="welcome-title" class="mt-4 text-3xl font-bold leading-tight tracking-tight text-neutral-900 dark:text-neutral-100 md:text-5xl">你好，我是 Cheney。</h1>
+                <p class="mt-4 text-sm leading-relaxed text-neutral-700 dark:text-neutral-300 md:text-base">这里用来记下写代码、折腾工具和日常生活里的新发现。</p>
+                <a href={url("/about/")} class="btn-regular mt-7 inline-flex min-h-11 items-center gap-2 rounded-xl px-4 text-sm font-bold">
+                    关于我 <Icon name="material-symbols:chevron-right-rounded" class="size-5" aria-hidden="true" />
+                </a>
+            </div>
+        </section>
+        <section class="card-base flex items-center gap-3 px-5 py-4 md:gap-4 md:px-6 md:py-5" aria-labelledby="posts-title">
+            <div class="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[var(--btn-regular-bg)] text-[var(--primary)]">
+                <Icon name="material-symbols:edit-note-rounded" class="size-6" aria-hidden="true" />
+            </div>
+            <div class="min-w-0 flex-1">
+                <h2 id="posts-title" class="font-bold text-neutral-900 dark:text-neutral-100">最新文章</h2>
+                <p class="mt-0.5 text-sm text-neutral-600 dark:text-neutral-400">第一篇文章还没发布。</p>
+            </div>
+            <a href={url("/archive/")} aria-label="查看文章归档" class="btn-regular flex min-h-11 shrink-0 items-center gap-1 rounded-lg px-3 text-sm font-bold">
+                归档 <Icon name="material-symbols:chevron-right-rounded" class="size-4" aria-hidden="true" />
+            </a>
+        </section>
+    </div>
+)}
